@@ -207,9 +207,11 @@
                         <a href="https://scholar.google.com/citations?user=-UGa1fsAAAAJ&hl=en" target="_blank" class="text-gray-600 hover:text-accent transition-colors" title="Google Scholar">
                             <i class="fa-solid fa-graduation-cap fa-lg"></i>
                         </a>
+                        <!--
                         <a href="https://www.overleaf.com/read/hhkfxkdptjmd#596d6b" target="_blank" rel="noopener noreferrer" class="text-gray-600 hover:text-accent transition-colors" title="CV">
                             <i class="fa-solid fa-id-card fa-lg"></i>
                         </a>
+                        -->
                     </div>
 
                     <div id="visitor-card" class="relative">
@@ -236,10 +238,10 @@
                 <h2 class="text-xl font-bold border-b border-gray-200 pb-2 mb-4 text-gray-900 uppercase tracking-wide text-sm">Biography</h2>
                 <div class="text-gray-700 leading-relaxed space-y-4 text-justify">
                     <p>
-                        Hi there! I am currently a 3rd-year Ph.D. student at the <a href="https://software.nju.edu.cn/" target="_blank" class="text-accent hover:underline font-medium">Software Institute</a> and the <a href="https://keysoftlab.nju.edu.cn/" target="_blank" class="text-accent hover:underline font-medium">State Key Laboratory for Novel Software Technology</a>, <a href="https://www.nju.edu.cn/en/" target="_blank" class="text-accent hover:underline font-medium">Nanjing University (NJU)</a>, fortunate to be co-advised by <a href="https://hetieke.cn" target="_blank" class="text-accent hover:underline font-medium">Prof. Tieke He</a> and <a href="https://cs.nju.edu.cn/58/18/c2639a153624/page.htm" target="_blank" class="text-accent hover:underline font-medium">Prof. Jianhua Zhao</a>. Prior to that, I received my B.Eng. degree (2024) in Software Engineering from <a href="https://www.nju.edu.cn/en/" target="_blank" class="text-accent hover:underline font-medium">Nanjing University</a>, advised by <a href="https://hetieke.cn" target="_blank" class="text-accent hover:underline font-medium">Prof. Tieke He</a>. You can find my <a href="https://www.overleaf.com/read/hhkfxkdptjmd#596d6b" target="_blank" rel="noopener noreferrer" class="text-accent hover:underline font-medium">CV</a> online.
+                        Hi there! I am currently a 3rd-year Ph.D. student at the <a href="https://software.nju.edu.cn/" target="_blank" class="text-accent hover:underline font-medium">Software Institute</a> and the <a href="https://keysoftlab.nju.edu.cn/" target="_blank" class="text-accent hover:underline font-medium">State Key Laboratory for Novel Software Technology</a>, <a href="https://www.nju.edu.cn/en/" target="_blank" class="text-accent hover:underline font-medium">Nanjing University (NJU)</a>, fortunate to be co-advised by <a href="https://hetieke.cn" target="_blank" class="text-accent hover:underline font-medium">Prof. Tieke He</a> and <a href="https://cs.nju.edu.cn/58/18/c2639a153624/page.htm" target="_blank" class="text-accent hover:underline font-medium">Prof. Jianhua Zhao</a>. Prior to that, I received my B.Eng. degree (2024) in Software Engineering from <a href="https://www.nju.edu.cn/en/" target="_blank" class="text-accent hover:underline font-medium">Nanjing University</a>, advised by <a href="https://hetieke.cn" target="_blank" class="text-accent hover:underline font-medium">Prof. Tieke He</a>.<!-- You can find my <a href="https://www.overleaf.com/read/hhkfxkdptjmd#596d6b" target="_blank" rel="noopener noreferrer" class="text-accent hover:underline font-medium">CV</a> online. -->
                     </p>
                     <p>
-                        I am currently a Research Intern at <a href="https://www.antgroup.com/en" target="_blank" class="text-accent hover:underline font-medium">Ant Group</a> (i.e., Alipay, the largest fintech company in China), mentored by <a href="https://www.linkedin.com/in/liu-tengfei" target="_blank" class="text-accent hover:underline font-medium">Dr. Tengfei Liu</a>, focusing on tabular and relational foundation models. Previously, I also interned at <a href="https://www.antgroup.com/en" target="_blank" class="text-accent hover:underline font-medium">Ant Group</a> mentored by <a href="https://yongchao-liu.github.io" target="_blank" class="text-accent hover:underline font-medium">Dr. Yongchao Liu</a>, working on learning with graphs and tabular data. I have published 10+ papers in top-tier AI and data mining conferences and journals, including NeurIPS, ICLR, KDD, WWW, ACL and TKDE.
+                        I am currently a Research Intern at <a href="https://www.antgroup.com/en" target="_blank" class="text-accent hover:underline font-medium">Ant Group</a> (i.e., Alipay, the largest fintech company in China), mentored by <a href="https://www.linkedin.com/in/liu-tengfei" target="_blank" class="text-accent hover:underline font-medium">Dr. Tengfei Liu</a>, focusing on tabular and relational foundation models. Previously, I also interned at <a href="https://www.antgroup.com/en" target="_blank" class="text-accent hover:underline font-medium">Ant Group</a> mentored by <a href="https://yongchao-liu.github.io" target="_blank" class="text-accent hover:underline font-medium">Dr. Yongchao Liu</a>, working on learning with graphs and tabular data.<!-- I have published 10+ papers in top-tier AI and data mining conferences and journals, including NeurIPS, ICLR, KDD, WWW, ACL and TKDE. -->
                     </p>
 
                     <div>
@@ -1134,8 +1136,10 @@
     <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/topojson-client@3/dist/topojson-client.min.js"></script>
     <script>
-        // Append-only log of approximate city + country. IP addresses are not stored.
-        const VISITOR_LOG = "https://crudcrud.com/api/f75b40fafa734bd1a759f91e7cfb6e05/visits";
+        // Approximate city + country only. IP addresses are not stored.
+        // Free bins expire 30 days after the last write; each saved visit renews that window.
+        const VISITOR_BIN = "https://jsonstorage.com/1O1jpmtzePDm_9";
+        const VISITOR_KEY = "EDUqO1Ej_A60HFczo9o0AIZRXHjcJcAn";
 
         document.addEventListener("DOMContentLoaded", function () {
             const svg = document.getElementById("visitor-map");
@@ -1322,22 +1326,42 @@
                 }
             }
 
+            async function readVisits() {
+                const res = await fetch(VISITOR_BIN, { cache: "no-store" });
+                if (!res.ok) throw new Error("read failed");
+                const data = await res.json();
+                return Array.isArray(data.visits) ? data.visits : [];
+            }
+
+            async function writeVisits(visits) {
+                const res = await fetch(VISITOR_BIN, {
+                    method: "PUT",
+                    cache: "no-store",
+                    headers: {
+                        "Content-Type": "application/json",
+                        "X-Bin-Key": VISITOR_KEY
+                    },
+                    body: JSON.stringify({ visits: visits.slice(-600) })
+                });
+                if (!res.ok) throw new Error("write failed");
+            }
+
             async function recordVisit() {
                 const storageKey = rememberToday();
-                if (!storageKey) return null;
+                if (!storageKey) return { skipped: true };
                 let geo;
                 try {
                     geo = await fetch("https://get.geojs.io/v1/ip/geo.json").then(function (r) { return r.json(); });
                 } catch (e) {
                     try { localStorage.removeItem(storageKey); } catch (err) {}
-                    return null;
+                    return { failed: true };
                 }
                 const cc = String(geo.country_code || "").toUpperCase();
                 const lat = Math.round(parseFloat(geo.latitude) * 10) / 10;
                 const lng = Math.round(parseFloat(geo.longitude) * 10) / 10;
                 if (!/^[A-Z]{2}$/.test(cc) || !Number.isFinite(lat) || !Number.isFinite(lng)) {
                     try { localStorage.removeItem(storageKey); } catch (e) {}
-                    return null;
+                    return { failed: true };
                 }
                 const body = {
                     cc: cc,
@@ -1346,25 +1370,23 @@
                     lat: lat,
                     lng: lng
                 };
-                try {
-                    const res = await fetch(VISITOR_LOG, {
-                        method: "POST",
-                        headers: { "Content-Type": "application/json" },
-                        body: JSON.stringify(body)
-                    });
-                    if (!res.ok) throw new Error("log failed");
-                    latestKey = lat.toFixed(1) + "," + lng.toFixed(1);
-                    return body;
-                } catch (e) {
-                    try { localStorage.removeItem(storageKey); } catch (err) {}
-                    return null;
+                for (let attempt = 0; attempt < 3; attempt++) {
+                    try {
+                        const visits = await readVisits();
+                        visits.push(body);
+                        await writeVisits(visits);
+                        latestKey = lat.toFixed(1) + "," + lng.toFixed(1);
+                        return { visit: body };
+                    } catch (e) {}
                 }
+                try { localStorage.removeItem(storageKey); } catch (err) {}
+                return { failed: true };
             }
 
             Promise.all([
                 fetch("https://cdn.jsdelivr.net/npm/world-atlas@2/countries-110m.json").then(function (r) { return r.json(); }),
                 fetch("https://cdn.jsdelivr.net/gh/lukes/ISO-3166-Countries-with-Regional-Codes@master/slim-2/slim-2.json").then(function (r) { return r.json(); }),
-                fetch(VISITOR_LOG).then(function (r) { return r.ok ? r.json() : []; }).catch(function () { return []; })
+                readVisits()
             ]).then(async function (loaded) {
                 const world = loaded[0];
                 const iso = loaded[1];
@@ -1373,10 +1395,13 @@
                 iso.forEach(function (row) {
                     if (row["alpha-2"] && row["country-code"]) idByCc.set(row["alpha-2"], String(row["country-code"]));
                 });
-                const added = await recordVisit();
-                if (added) visits = visits.concat([added]);
+                const result = await recordVisit();
+                if (result.visit) visits = visits.concat([result.visit]);
                 summary = summarize(visits);
                 render();
+                if (result.failed && !summary.visits) {
+                    stats.textContent = "Visitor log could not be updated.";
+                }
                 if (window.ResizeObserver) {
                     new ResizeObserver(function () { render(); }).observe(card);
                 } else {
