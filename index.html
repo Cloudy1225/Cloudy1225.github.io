@@ -288,6 +288,15 @@
                 <div class="bg-slate-50 rounded-lg p-4 border border-slate-100 max-h-64 overflow-y-auto news-scroll shadow-inner">
                     <ul class="space-y-3 text-sm">
                         <li class="flex gap-3">
+                            <span class="font-mono text-gray-500 whitespace-nowrap text-xs font-bold pt-1">03 Dec 2026</span>
+                            <span>
+                                <a href="https://github.com/Cloudy1225/PyAGC" target="_blank" class="text-accent hover:underline"><b>PyAGC</b></a>
+                                was selected in the
+                                <a href="https://mp.weixin.qq.com/s/NEmZzuN_hX4Ja3QJyg0Teg" target="_blank" rel="noopener noreferrer" class="text-accent hover:underline"><b>Youth Open Source Fund Seed Program</b></a>
+                                by the CCF Open Source Development Committee!
+                            </span>
+                        </li>
+                        <li class="flex gap-3">
                             <span class="font-mono text-gray-500 whitespace-nowrap text-xs font-bold pt-1">16 Oct 2026</span>
                             <span>
                                 Honored with the <b>NeurIPS 2026 Top Reviewer</b>,
@@ -427,6 +436,7 @@
                             <a href="https://arxiv.org/abs/2602.08519" target="_blank" class="text-accent hover:underline">[NeurIPS 2026]</a>
                             <a href="https://arxiv.org/abs/2603.20829" target="_blank" class="text-accent hover:underline">[Survey Paper]</a>
                             <a href="https://github.com/Cloudy1225/PyAGC/blob/main/AWESOME_AGC.md" target="_blank" class="text-accent hover:underline">[AWESOME_AGC_Papers]</a>
+                            <a href="https://mp.weixin.qq.com/s/NEmZzuN_hX4Ja3QJyg0Teg" target="_blank" rel="noopener noreferrer" class="text-accent hover:underline">[CCF Seed Program]</a>
                         </div>
                     </div>
 
@@ -445,7 +455,7 @@
                         </div>
                     </div>
 
-                    <div class="flex flex-col gap-1">
+                    <!-- <div class="flex flex-col gap-1">
                         <div class="font-bold text-gray-900">Awesome Link Prediction</div>
                         <p class="text-sm text-gray-700">
                             A curated and continuously updated collection of papers and resources on link prediction across graphs, temporal graphs, heterogeneous graphs, etc. Community contributions and stars are appreciated.
@@ -455,7 +465,7 @@
                                 [GitHub]
                             </a>
                         </div>
-                    </div>
+                    </div> -->
 
                     <div class="flex flex-col gap-1">
                         <div class="font-bold text-gray-900">Heterogeneous Text-Attributed Graph Datasets</div>
@@ -588,6 +598,11 @@
                         <li>
                             Postgraduate Research &amp; Practice Innovation Program of Jiangsu Province, 2026
                             <span class="text-gray-500">（江苏省研究生科研实践创新计划）</span>
+                        </li>
+                        <li>
+                            Youth Open Source Fund Seed Program, Basic-level Project, CCF Open Source Development Committee, 2026
+                            <span class="text-gray-500">（CCF开源发展技术委员会青年开源专项基金种子计划基础级项目）</span>
+                            <a href="https://mp.weixin.qq.com/s/NEmZzuN_hX4Ja3QJyg0Teg" target="_blank" rel="noopener noreferrer" class="text-accent hover:underline">[Announcement]</a>
                         </li>
                     </ul>
                 </section>
@@ -725,7 +740,7 @@
                 venue: "NeurIPS 2026",
                 year: 2026,
                 tags: ["Text-Attributed Graph", "Taxonomy", "GNN", "LLM"],
-                selected: true,
+                selected: false,
                 links: [
                     { name: "Paper", url: "https://openreview.net/forum?id=Rm5u5TMKcq", icon: "fa-regular fa-file-pdf" },
                     { name: "Code", url: "https://github.com/Cloudy1225/SHiFT", icon: "fa-brands fa-github" }
@@ -769,25 +784,25 @@
                     { name: "Code", url: "https://github.com/YuZhiyin/Data-Efficient-RL", icon: "fa-brands fa-github" }
                 ]
             },
-            {
-                title: "Effective Inference on Dynamic Graphs via Entropy Driven Routing",
-                authors: "Yinfeng Chen, Yanbin Wei, <b>Yunhui Liu</b>, Qizhuo Xie, Qianzi Hou, Bin Chong, Tieke He",
-                venue: "ACL 2026 Findings",
-                year: 2026,
-                tags: ["GNN", "LLM"],
-                selected: false,
-                links: [
-                    { name: "Paper", url: "https://arxiv.org", icon: "fa-regular fa-file-pdf" },
-                    { name: "Code", url: "https://github.com", icon: "fa-brands fa-github" }
-                ]
-            },
+            // {
+            //     title: "Effective Inference on Dynamic Graphs via Entropy Driven Routing",
+            //     authors: "Yinfeng Chen, Yanbin Wei, <b>Yunhui Liu</b>, Qizhuo Xie, Qianzi Hou, Bin Chong, Tieke He",
+            //     venue: "ACL 2026 Findings",
+            //     year: 2026,
+            //     tags: ["GNN", "LLM"],
+            //     selected: false,
+            //     links: [
+            //         { name: "Paper", url: "https://arxiv.org", icon: "fa-regular fa-file-pdf" },
+            //         { name: "Code", url: "https://github.com", icon: "fa-brands fa-github" }
+            //     ]
+            // },
             {
                 title: "Towards Anomaly-Aware Pre-Training and Fine-Tuning for Graph Anomaly Detection",
                 authors: "<b>Yunhui Liu</b>, Jiashun Cheng, Yiqing Lin, Qizhuo Xie, Jia Li, Fugee Tsung, Hongzhi Yin, Tao Zheng, Jianhua Zhao, Tieke He ",
                 venue: "ICLR 2026",
                 year: 2026,
                 tags: ["Anomaly Detection", "Self-Supervised Learning", "GNN"],
-                selected: true,
+                selected: false,
                 links: [
                     { name: "Paper", url: "https://openreview.net/forum?id=mAVEAimDwV", icon: "fa-regular fa-file-pdf" },
                     { name: "Code", url: "https://github.com/Cloudy1225/APF", icon: "fa-brands fa-github" }
@@ -811,7 +826,7 @@
                 venue: "WWW 2026",
                 year: 2026,
                 tags: ["Efficiency & Scalability", "Anomaly Detection", "GNN"],
-                selected: true,
+                selected: false,
                 links: [
                     { name: "Paper", url: "https://arxiv.org/abs/2603.08137", icon: "fa-regular fa-file-pdf" },
                     { name: "Code", url: "https://github.com/Cloudy1225/SAGAD", icon: "fa-brands fa-github" }
@@ -823,7 +838,7 @@
                 venue: "KDD 2026",
                 year: 2026,
                 tags: ["Text-Attributed Graph", "Taxonomy", "GNN", "LLM"],
-                selected: true,
+                selected: false,
                 links: [
                     { name: "Paper", url: "https://arxiv.org/abs/2603.08159", icon: "fa-regular fa-file-pdf" },
                     { name: "Code", url: "https://github.com/Cloudy1225/TIER", icon: "fa-brands fa-github" }
@@ -835,7 +850,7 @@
                 venue: "TKDE 2025",
                 year: 2025,
                 tags: ["Efficiency & Scalability", "Knowledge Distillation", "GNN"],
-                selected: true,
+                selected: false,
                 links: [
                     { name: "Paper", url: "https://arxiv.org/abs/2411.14035", icon: "fa-regular fa-file-pdf" },
                     { name: "Code", url: "https://github.com/Cloudy1225/HG2M", icon: "fa-brands fa-github" }
